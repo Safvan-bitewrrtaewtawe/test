@@ -13,4 +13,4 @@ const payment = calculatePayment(1000, 2);
 
 console.log("Payment Amount:", payment.amount);
 console.log("Transaction Fee:", payment.fee);
-console.log("Total Amount:", payment.total);
+console.log("Total Amountsssss:", payment.total);
